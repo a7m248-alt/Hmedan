@@ -1,0 +1,146 @@
+*{
+margin: 0;
+}
+.A0{
+  background-color: rgb(60, 0, 78);
+  padding: 40px 40px ;
+}
+.A1{
+  height: 670px;
+  border-radius: 10px;
+  
+}
+.A11{
+  background-color: blueviolet;
+  border-radius: 10px;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 5px 0px;
+}
+.A11 img{
+  position: relative;
+  width: 98%;
+  height: 98%;
+  border-radius: 10px;
+  background-size: cover;
+
+}
+.A{
+  position: relative;
+  top: -655px;
+  margin: 10px;
+  padding: 0 120px ;
+}
+.A2{
+display: flex;
+justify-content: space-between;
+width: 100%;
+border-radius: 10px;
+}
+.A21 a{
+  text-decoration: none;
+color: white;
+
+}
+.A21{
+  display: flex;
+  align-items: center;
+}
+.A22 a{
+  text-decoration: none;
+color: white;
+}
+.A22{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+.A23 button{
+  padding: 10px 15px;
+  display: flex;
+  justify-content: center;
+  background-color: rgb(60, 0, 78);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor:  pointer;
+  transition: all 0.2s;
+  box-shadow:  0 5px 15px rgba(0,0,0,0.2);
+}
+.A3{
+position: absolute;
+top: 170px;
+width: 50%;
+left: 165px;
+height: 400px;
+display: grid;
+}
+.A31 button{
+  padding: 8px 15px;
+  display: flex;
+  justify-content: center;
+  background-color: rgb(24, 19, 26);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  box-shadow:  0 5px 15px rgba(0,0,0,0.2);
+cursor: pointer;
+}
+.A32{
+font-size: 20px;
+color: white;
+}
+.A33{
+color: white;
+}
+.A34 input{
+  background-color: rgb(12, 12, 12);
+  border: "1px solid white";
+  padding: 9px 0px 9px 15px;
+  width: 280px;
+  border: none;
+  border-radius: 9px;
+  box-shadow:  0 5px 15px rgba(0,0,0,0.2);
+
+}
+.A34 ::placeholder{
+color: rgb(39, 39, 39);
+}
+.A34 button{
+    padding: 9px;
+  justify-content: center;
+  background-color: rgb(60, 0, 78);
+  color: white;
+  cursor: pointer;
+  border: none;
+  border-radius: 9px;
+  box-shadow:  0 5px 15px rgba(0,0,0,0.2);
+}
+
+.A35{
+background-color: rgb(255, 255, 255);
+position: absolute;
+top: 240px;
+height: 260px;
+width: 250px;
+right: 110px;
+}
+.A35 img{
+ width: 100%;
+ height: 100%;
+
+}
+.A4 {
+  display: flex;
+  position: absolute;
+  top: 600px;
+  color: white;
+  gap: 50px;
+  left: 160px;
+}
